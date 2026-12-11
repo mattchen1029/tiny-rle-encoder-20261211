@@ -4,4 +4,4 @@
 
 # Tiny RLE
 
-Entry for the [make.fun bounty "Tiny RLE: Shortest Node 22 Run-Length Encoder Wins"](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e): a golfed Node.js 22 run-length encoder in `main.ts`.
+Entry for the [make.fun bounty "Tiny RLE: Shortest Node 22 Run-Length Encoder Wins"](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e): a golfed Node.js 22 run-length encoder in `main.ts` — one regex replace turns each line's runs into length+letter pairs.
